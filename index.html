@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Form Validation</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  <style>
+    body {
+      background: #f4f7fb;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .page-header {
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .form-container {
+      max-width: 450px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    .error-text {
+      color: red;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="page-header" style="color: green;">kindly fill your the form</h1>
+
+    <div class="form-container">
+      <form name="myform" onsubmit="return validation()">
+
+        <label>Name</label>
+        <input type="text" name="name" class="form-control" />
+        <span id="nameError" class="error-text"></span>
+        <br />
+
+        <label>Contact</label>
+        <input type="text" name="contact" class="form-control" />
+        <span id="contactError" class="error-text"></span>
+        <br />
+
+        <label>Email</label>
+        <input type="email" name="email" class="form-control" />
+        <span id="emailError" class="error-text"></span>
+        <br />
+
+        <label>Number</label>
+        <input type="number" name="number" class="form-control" />
+        <span id="numberError" class="error-text"></span>
+        <br />
+
+        <label>Password</label>
+        <input type="password" name="password" class="form-control" />
+        <span id="passwordError" class="error-text"></span>
+        <br />
+
+        <label>Number</label>
+        <input type="number" name="number" class="form-control" />
+        <span id="numberError" class="error-text"></span>
+        <br />
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function validation() {
+      var name = document.myform.name.value.trim();
+      var password = document.myform.password.value.trim();
+      var contact = document.myform.contact.value.trim();
+      var email = document.myform.email.value.trim();
+      var number = document.myform.number.value.trim();
+
+      document.getElementById("nameError").innerHTML = "";
+      document.getElementById("passwordError").innerHTML = "";
+      document.getElementById("contactError").innerHTML = "";
+      document.getElementById("emailError").innerHTML = "";
+      document.getElementById("numberError").innerHTML = "";
+
+      var valid = true;
+
+      if (name === "") {
+        document.getElementById("nameError").innerHTML = "Name cannot be empty";
+        valid = false;
+      }
+
+      if (password.length < 10) {
+        document.getElementById("passwordError").innerHTML = "Password must be at least 10 characters";
+        valid = false;
+      }
+
+      if (contact === "") {
+        document.getElementById("contactError").innerHTML = "Contact cannot be empty";
+        valid = false;
+      }
+
+      if (email === "" || !email.includes('@')) {
+        document.getElementById("emailError").innerHTML = "Enter a valid email address";
+        valid = false;
+      }
+
+      if (number === "" || isNaN(number)) {
+        document.getElementById("numberError").innerHTML = "Enter a valid numeric value";
+        valid = false;
+      }
+
+      return valid;
+    }
+  </script>
+</body>
+</html>

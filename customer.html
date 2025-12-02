@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Service - Freelancer Developer</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  <style>
+    body {
+      background: #f4f7fb;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .header {
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+
+    .service-box {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+    }
+
+    .contact-form {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-top: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-custom {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    .faq-section {
+      margin-top: 30px;
+    }
+
+    .panel-heading {
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="header">Customer Service</h1>
+    <p class="text-center lead">Need help? I’m here to assist you with all your project and service needs.</p>
+
+    <div class="row">
+      <div class="col-md-4">
+        <div class="service-box">
+          <h3>💬 General Support</h3>
+          <p>Have questions about a project, service, or working process? I’ll provide clear and quick answers.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-box">
+          <h3>🛠 Technical Assistance</h3>
+          <p>Facing issues with your website, code, or hosting? I can help you troubleshoot professionally.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-box">
+          <h3>📦 Project Updates</h3>
+          <p>Get updates, track progress, and share requirements anytime during development.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-section">
+      <h2 class="text-center">Frequently Asked Questions</h2>
+
+      <div class="panel-group" id="faqAccordion">
+        <div class="panel panel-default">
+          <div class="panel-heading" data-toggle="collapse" data-target="#q1">How do I start a new project?</div>
+          <div id="q1" class="panel-collapse collapse">
+            <div class="panel-body">Contact me using the form below or through email to discuss your requirements.</div>
+          </div>
+        </div>
+
+        <div class="panel panel-default">
+          <div class="panel-heading" data-toggle="collapse" data-target="#q2">How long does development take?</div>
+          <div id="q2" class="panel-collapse collapse">
+            <div class="panel-body">Timing depends on project size. I deliver efficiently with regular updates.</div>
+          </div>
+        </div>
+
+        <div class="panel panel-default">
+          <div class="panel-heading" data-toggle="collapse" data-target="#q3">Do you provide maintenance?</div>
+          <div id="q3" class="panel-collapse collapse">
+            <div class="panel-body">Yes, I offer ongoing support, bug fixes, and improvements.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h2 class="text-center">Contact Customer Support</h2>
+
+      <form>
+        <label>Your Name</label>
+        <input type="text" class="form-control" required />
+        <br />
+
+        <label>Email</label>
+        <input type="email" class="form-control" required />
+        <br />
+
+        <label>Subject</label>
+        <input type="text" class="form-control" required />
+        <br />
+
+        <label>Message</label>
+        <textarea class="form-control" rows="5" required></textarea>
+        <br />
+
+        <button type="submit" class="btn btn-primary btn-custom">Send Message</button>
+
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
